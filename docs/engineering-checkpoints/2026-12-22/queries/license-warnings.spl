@@ -1,0 +1,4 @@
+index=_internal source=*license_usage.log type=SlaveWarnSummary earliest=-60d
+| table _time warnct winsz lastwarn
+| sort 0 - _time
+| head 10

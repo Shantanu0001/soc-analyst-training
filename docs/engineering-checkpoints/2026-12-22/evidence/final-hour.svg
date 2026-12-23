@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 458" width="1000" height="458" role="img" aria-labelledby="title" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="title">Sysmon event distribution during the final hour</title>
+<rect width="1000" height="458" rx="16" fill="#f6f8fb"/>
+<text x="38" y="50" text-anchor="start" fill="#112d45" font-size="28" font-weight="700">8,339 retained events</text>
+<text x="962" y="48" text-anchor="end" fill="#455d72" font-size="18" font-weight="400">22 Dec 2026   /   13:21:37–14:21:37 local</text>
+<text x="38" y="119" text-anchor="start" fill="#112d45" font-size="20" font-weight="400">File creation</text>
+<rect x="297" y="99" width="485" height="26" rx="5" fill="#e2e9f0"/>
+<rect x="297" y="99" width="438.05" height="26" rx="5" fill="#066960"/>
+<text x="873" y="119" text-anchor="end" fill="#112d45" font-size="20" font-weight="700">4,516</text>
+<text x="962" y="119" text-anchor="end" fill="#455d72" font-size="19" font-weight="400">54.2%</text>
+<text x="38" y="180" text-anchor="start" fill="#112d45" font-size="20" font-weight="400">Registry keys</text>
+<rect x="297" y="160" width="485" height="26" rx="5" fill="#e2e9f0"/>
+<rect x="297" y="160" width="185.17" height="26" rx="5" fill="#066960"/>
+<text x="873" y="180" text-anchor="end" fill="#112d45" font-size="20" font-weight="700">1,909</text>
+<text x="962" y="180" text-anchor="end" fill="#455d72" font-size="19" font-weight="400">22.9%</text>
+<text x="38" y="241" text-anchor="start" fill="#112d45" font-size="20" font-weight="400">Process start and end</text>
+<rect x="297" y="221" width="485" height="26" rx="5" fill="#e2e9f0"/>
+<rect x="297" y="221" width="97.19" height="26" rx="5" fill="#526f98"/>
+<text x="873" y="241" text-anchor="end" fill="#112d45" font-size="20" font-weight="700">1,002</text>
+<text x="962" y="241" text-anchor="end" fill="#455d72" font-size="19" font-weight="400">12.0%</text>
+<text x="38" y="302" text-anchor="start" fill="#112d45" font-size="20" font-weight="400">Registry values</text>
+<rect x="297" y="282" width="485" height="26" rx="5" fill="#e2e9f0"/>
+<rect x="297" y="282" width="52.19" height="26" rx="5" fill="#066960"/>
+<text x="873" y="302" text-anchor="end" fill="#112d45" font-size="20" font-weight="700">538</text>
+<text x="962" y="302" text-anchor="end" fill="#455d72" font-size="19" font-weight="400">6.5%</text>
+<text x="38" y="363" text-anchor="start" fill="#112d45" font-size="20" font-weight="400">Other events</text>
+<rect x="297" y="343" width="485" height="26" rx="5" fill="#e2e9f0"/>
+<rect x="297" y="343" width="36.28" height="26" rx="5" fill="#526f98"/>
+<text x="873" y="363" text-anchor="end" fill="#112d45" font-size="20" font-weight="700">374</text>
+<text x="962" y="363" text-anchor="end" fill="#455d72" font-size="19" font-weight="400">4.5%</text>
+<text x="38" y="422" text-anchor="start" fill="#066960" font-size="20" font-weight="700">File and registry activity accounted for 6,963 events (83.5%).</text>
+</svg>

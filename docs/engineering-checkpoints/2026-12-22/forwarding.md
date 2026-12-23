@@ -32,17 +32,7 @@ The operator session could read the channel. Test with the actual service identi
 
 The design calls for the sender to authenticate the receiver. No client certificate was issued. The guest's short-name lookup failed with `ERROR_INVALID_NAME`. An offline SAN check does not fix name resolution. Establish a stable, resolvable identity supported by the forwarder's verification behavior before enabling traffic.
 
-```mermaid
-flowchart TD
-    A["Private signing area"] -->|"Signs"| B["Receiver certificate"]
-    A -->|"Export public CA"| C["DER transfer"]
-    B --> D["Certificate + leaf key + CA"]
-    D --> E["Restricted receiver file"]
-    C -->|"Verify SHA-256"| F["Windows CA in PEM format"]
-    E -. "Pending" .-> G["TLS listener"]
-    F -. "Pending" .-> H["Forwarder trust check"]
-    H -. "Verify peer" .-> G
-```
+![Ubuntu retained the signing and server keys. Windows received the public CA. The TLS listener and peer check are pending.](evidence/receiver-trust.svg)
 
 | Control | Recorded operation | Result and limit |
 |---|---|---|

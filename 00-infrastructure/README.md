@@ -11,16 +11,7 @@
 | Ubuntu Server 22.04.5 LTS | Standalone Splunk 10.2.9, Free license group | November inventory recorded 4 vCPU and roughly 3.8 GiB RAM. December root filesystem reported 77G total, 32G used and 42G available. |
 | Windows 11 Pro guest | Local Sysmon and staged Universal Forwarder | Channel enabled. Pilot service manual and stopped. |
 
-```mermaid
-flowchart TD
-    A["Host-only segment"] --- B["Analyst guest"]
-    B -->|"NAT adapter · SSH"| C["Ubuntu SSH"]
-    C -->|"Loopback tunnel"| D["Splunk Web"]
-    E["Windows guest"] -->|"NAT adapter · TCP test"| F["UFW"]
-    F -->|"One source allowed"| G["Receiver 9997"]
-    H["Other lab guests"] -. "Denied by policy" .-> F
-    D --> I["Search and index administration"]
-```
+![Kali used SSH to reach Splunk Web. UFW allowed the Windows guest to reach TCP 9997. A denial test remains open.](diagrams/network-access.svg)
 
 The denied path refers to TCP 9997. It describes the December firewall policy. A fresh negative connection test from another guest is outstanding. NAT permits communication and outbound access. It provides no proof of segmentation.
 

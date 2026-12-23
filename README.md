@@ -19,17 +19,7 @@ A search that returned zero events led to two separate checks. Could Splunk stil
 
 ## Lab at the checkpoint
 
-```mermaid
-flowchart TD
-    A["Analyst workstation"] -->|"SSH tunnel"| B["Splunk Web"]
-    B --> C["Historical search"]
-    C --> D["main"]
-    C --> E["BOTSv3"]
-    F["Windows Sysmon"] --> G["Local operational channel"]
-    G -. "Access test pending" .-> H["Forwarder stopped"]
-    H -. "TLS cutover pending" .-> I["Splunk receiver"]
-    I -. "Delivery unverified" .-> J["win_sysmon · 0 events"]
-```
+![SSH access enabled historical searches. Windows logged locally, with service access, TLS and delivery still pending.](00-infrastructure/diagrams/lab-overview.svg)
 
 Solid lines show paths observed in the lab. Dotted lines mark the proposed pilot. The historical indexes belong to earlier activity.
 

@@ -16,14 +16,7 @@ I used elevated Windows PowerShell and a 24-hour lookback. The records actually 
 | Registry key and value events | 6,513 | 2,447 |
 | ID 255 reports | 4 | 0 |
 
-```mermaid
-pie title Final hour of retained events
-    "File creation" : 4516
-    "Registry keys" : 1909
-    "Registry values" : 538
-    "Process start and end" : 1002
-    "Other events" : 374
-```
+![Final hour totals by category. File creation 4,516, registry keys 1,909, process starts and exits 1,002, registry values 538, other 374.](evidence/final-hour.svg)
 
 File and registry events contributed roughly 83.5% of the final-hour count. Examine the top writers, parent processes and target classes over idle and update periods before considering exclusions. A count alone cannot distinguish routine maintenance from useful security signals.
 

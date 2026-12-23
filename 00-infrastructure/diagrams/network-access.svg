@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 554" width="1000" height="554" role="img" aria-labelledby="title" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="title">Management access and receiver firewall policy</title>
+<rect width="1000" height="554" rx="16" fill="#f6f8fb"/>
+<path d="M500 26V530" stroke="#cbd8e2" stroke-width="2"/>
+<text x="250" y="46" text-anchor="middle" fill="#455d72" font-size="18" font-weight="700">ANALYST ACCESS</text>
+<text x="750" y="46" text-anchor="middle" fill="#455d72" font-size="18" font-weight="700">RECEIVER ACCESS</text>
+<path d="M250 144V172" stroke="#066960" stroke-width="3" fill="none"/>
+<path d="M250 182l-7 -11h14Z" fill="#066960"/>
+<path d="M250 259V287" stroke="#066960" stroke-width="3" fill="none"/>
+<path d="M250 297l-7 -11h14Z" fill="#066960"/>
+<path d="M250 374V402" stroke="#066960" stroke-width="3" fill="none"/>
+<path d="M250 412l-7 -11h14Z" fill="#066960"/>
+<rect x="45" y="72" width="410" height="70" rx="10" fill="#ffffff" stroke="#b1c7d6" stroke-width="1.5"/>
+<text x="250" y="103" text-anchor="middle" fill="#112d45" font-size="21" font-weight="700">Kali Purple</text>
+<text x="250" y="128" text-anchor="middle" fill="#455d72" font-size="17" font-weight="400">Host-only and NAT adapters</text>
+<rect x="45" y="187" width="410" height="70" rx="10" fill="#ffffff" stroke="#b1c7d6" stroke-width="1.5"/>
+<text x="250" y="218" text-anchor="middle" fill="#112d45" font-size="21" font-weight="700">Ubuntu SSH</text>
+<text x="250" y="243" text-anchor="middle" fill="#455d72" font-size="17" font-weight="400">NAT network · TCP 22</text>
+<rect x="45" y="302" width="410" height="70" rx="10" fill="#ffffff" stroke="#b1c7d6" stroke-width="1.5"/>
+<text x="250" y="333" text-anchor="middle" fill="#112d45" font-size="21" font-weight="700">Splunk Web</text>
+<text x="250" y="358" text-anchor="middle" fill="#455d72" font-size="17" font-weight="400">Loopback tunnel to TCP 8000</text>
+<rect x="45" y="417" width="410" height="70" rx="10" fill="#e0f5f1" stroke="#79bdb4" stroke-width="1.5"/>
+<text x="250" y="448" text-anchor="middle" fill="#066960" font-size="21" font-weight="700">Administration</text>
+<text x="250" y="473" text-anchor="middle" fill="#455d72" font-size="17" font-weight="400">Search and index management</text>
+<rect x="545" y="72" width="410" height="70" rx="10" fill="#e0f5f1" stroke="#79bdb4" stroke-width="1.5"/>
+<text x="750" y="103" text-anchor="middle" fill="#066960" font-size="21" font-weight="700">Windows 11 guest</text>
+<text x="750" y="128" text-anchor="middle" fill="#455d72" font-size="17" font-weight="400">NAT network · TCP test passed</text>
+<path d="M750 144V172" stroke="#066960" stroke-width="3" fill="none"/>
+<path d="M750 182l-7 -11h14Z" fill="#066960"/>
+<rect x="545" y="187" width="410" height="70" rx="10" fill="#ffffff" stroke="#b1c7d6" stroke-width="1.5"/>
+<text x="750" y="218" text-anchor="middle" fill="#112d45" font-size="21" font-weight="700">Ubuntu firewall</text>
+<text x="750" y="243" text-anchor="middle" fill="#455d72" font-size="17" font-weight="400">One source allowed on TCP 9997</text>
+<path d="M750 259V287" stroke="#066960" stroke-width="3" fill="none"/>
+<path d="M750 297l-7 -11h14Z" fill="#066960"/>
+<rect x="545" y="302" width="410" height="70" rx="10" fill="#e0f5f1" stroke="#79bdb4" stroke-width="1.5"/>
+<text x="750" y="333" text-anchor="middle" fill="#066960" font-size="21" font-weight="700">Splunk receiver</text>
+<text x="750" y="358" text-anchor="middle" fill="#455d72" font-size="17" font-weight="400">Plain TCP listener on port 9997</text>
+<rect x="545" y="417" width="410" height="70" rx="10" fill="#fff2df" stroke="#d7a969" stroke-width="1.5"/>
+<text x="750" y="448" text-anchor="middle" fill="#935112" font-size="21" font-weight="700">Other lab guests</text>
+<text x="750" y="473" text-anchor="middle" fill="#455d72" font-size="17" font-weight="400">Denied by policy · retest pending</text>
+</svg>

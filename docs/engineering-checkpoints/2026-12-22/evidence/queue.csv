@@ -1,0 +1,8 @@
+reported_category,first_report,second_report
+ProcessTerminate,3,4
+ProcessCreate,74,72
+ImageLoad,113,113
+CreateRemoteThread,2,2
+ProcessAccess,839,753
+FileCreate,37,32
+RegistryEvent,15315,15407

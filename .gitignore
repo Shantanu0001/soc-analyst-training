@@ -1,0 +1,106 @@
+# ==========================================================
+# Secrets and credentials
+# ==========================================================
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+**/secrets/
+**/credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# ==========================================================
+# Raw captures, datasets and private forensic evidence
+# ==========================================================
+*.pcap
+*.pcapng
+*.dmp
+*.mem
+*.vmem
+*.evtx
+*.raw
+*.tgz
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+evidence/private/
+evidence/raw/
+data/private/
+data/raw/
+local-data/
+
+# ==========================================================
+# Virtual machine and disk images
+# ==========================================================
+*.vmdk
+*.vdi
+*.qcow2
+*.vmsn
+*.vmss
+*.nvram
+
+# ==========================================================
+# Generated network-analysis output
+# ==========================================================
+zeek_analysis/
+zeek_analysis_solved/
+
+# ==========================================================
+# Local logs and temporary files
+# ==========================================================
+*.tmp
+*.bak
+*.swp
+*.log
+
+# ==========================================================
+# Operating system and editor files
+# ==========================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+desktop.ini
+
+# Operator-specific local environment; never publish
+project-management/LOCAL-ENVIRONMENT.md
+
+# Operator-only exports, credentials and generated evidence
+LOCAL-ENVIRONMENT.md
+**/private/
+**/raw/
+*.der
+*.cer
+*.crt
+*.csr
+*.p7b
+*.p7c
+*.jks
+*.kdbx
+*.ppk
+*.srl
+*.asc
+*.bundle
+*.patch
+*.msi
+*.etl
+*.conf
+*.ovpn
+*.sqlite*
+*.pcap.gz
+*.dump
+*.journal
+*.vmx
+*.vmsd
+*.iso
+known_hosts*
+__pycache__/
+*.py[cod]

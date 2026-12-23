@@ -1,0 +1,4 @@
+index=_internal source=*license_usage.log type=Usage earliest=@d latest=now
+| eval scope=if(idx="win_sysmon","Pilot","Other or unassigned")
+| stats sum(b) AS bytes BY scope
+| eval MiB=round(bytes/1048576,3)

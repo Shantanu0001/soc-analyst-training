@@ -1,0 +1,12 @@
+event_id,event_type,retained_count,retained_xml_mib,final_hour_count
+1,ProcessCreate,1424,2.829,500
+3,NetworkConnect,2,0.003,1
+4,ServiceStateChange,2,0.002,0
+5,ProcessTerminate,1364,1.179,502
+8,CreateRemoteThread,75,0.096,2
+10,ProcessAccess,638,1.236,205
+11,FileCreate,6715,7.309,4516
+12,RegistryKey,4912,4.870,1909
+13,RegistrySetValue,1601,1.822,538
+22,DnsQuery,751,0.799,166
+255,Error,4,0.003,0

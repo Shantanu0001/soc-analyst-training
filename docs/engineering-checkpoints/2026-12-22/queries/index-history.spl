@@ -1,0 +1,5 @@
+| tstats count min(_time) AS FirstEvent max(_time) AS LastEvent
+  WHERE index=* earliest=1 latest=now
+  BY index
+| convert ctime(FirstEvent) ctime(LastEvent)
+| sort - count

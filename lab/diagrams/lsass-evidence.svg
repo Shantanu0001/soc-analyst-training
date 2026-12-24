@@ -1,0 +1,30 @@
+<svg viewBox="0 0 1000 565" width="1000" height="565" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img"><title id="title">What would justify a stronger claim?</title><desc id="desc">Each row asks a different question. The original sample showed process starts. It lacked direct process access evidence for the May test.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#415971"/></marker></defs><g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="565" rx="16" fill="#f3f7fa" stroke="none" stroke-width="1.6"/>
+<text x="38" y="40" fill="#00695e" font-size="16" font-weight="700" text-anchor="start">02   /   EVIDENCE REVIEW     •     WINDOWS</text>
+<text x="38" y="83" fill="#143046" font-size="29" font-weight="700" text-anchor="start">What would justify a stronger claim?</text>
+<rect x="36" y="112" width="928" height="83" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<rect x="36" y="112" width="7" height="83" rx="3" fill="#00695e" stroke="none" stroke-width="1.6"/>
+<text x="60" y="146" fill="#143046" font-size="18" font-weight="700" text-anchor="start">A process started</text>
+<text x="60" y="174" fill="#00695e" font-size="17" font-weight="700" text-anchor="start">Seen in May</text>
+<text x="350" y="146" fill="#143046" font-size="18" font-weight="700" text-anchor="start">Sysmon 1  /  Process GUID and parent</text>
+<text x="350" y="174" fill="#415971" font-size="18" font-weight="400" text-anchor="start">I can identify a process instance.</text>
+<rect x="36" y="209" width="928" height="83" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<rect x="36" y="209" width="7" height="83" rx="3" fill="#b56032" stroke="none" stroke-width="1.6"/>
+<text x="60" y="243" fill="#143046" font-size="18" font-weight="700" text-anchor="start">It opened LSASS</text>
+<text x="60" y="271" fill="#893b20" font-size="17" font-weight="700" text-anchor="start">Missing in May</text>
+<text x="350" y="243" fill="#143046" font-size="18" font-weight="700" text-anchor="start">Sysmon 10  /  Source, target and rights</text>
+<text x="350" y="271" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Access rights limit what the process could do.</text>
+<rect x="36" y="306" width="928" height="83" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<rect x="36" y="306" width="7" height="83" rx="3" fill="#b56032" stroke="none" stroke-width="1.6"/>
+<text x="60" y="340" fill="#143046" font-size="18" font-weight="700" text-anchor="start">It wrote a file</text>
+<text x="60" y="368" fill="#893b20" font-size="17" font-weight="700" text-anchor="start">Link untested</text>
+<text x="350" y="340" fill="#143046" font-size="18" font-weight="700" text-anchor="start">Sysmon 11  /  Writer and target path</text>
+<text x="350" y="368" fill="#415971" font-size="18" font-weight="400" text-anchor="start">A path in a command cannot establish a write.</text>
+<rect x="36" y="403" width="928" height="83" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<rect x="36" y="403" width="7" height="83" rx="3" fill="#b56032" stroke="none" stroke-width="1.6"/>
+<text x="60" y="437" fill="#143046" font-size="18" font-weight="700" text-anchor="start">Someone used access</text>
+<text x="60" y="465" fill="#893b20" font-size="17" font-weight="700" text-anchor="start">Unresolved</text>
+<text x="350" y="437" fill="#143046" font-size="18" font-weight="700" text-anchor="start">Account audit  /  Session and activity</text>
+<text x="350" y="465" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Check authorization, timeline and alternatives.</text>
+<text x="36" y="533" fill="#415971" font-size="18" font-weight="400" text-anchor="start">November access records came from a different guest. They cannot complete the May case.</text>
+</g></svg>

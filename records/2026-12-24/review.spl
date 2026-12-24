@@ -1,0 +1,9 @@
+index=* earliest=0 latest=now _index_earliest=1798087200 _index_latest=1798088400
+| stats count min(_time) AS first max(_time) AS last BY index host sourcetype
+| convert ctime(first) ctime(last)
+
+index=win_sysmon earliest=0 latest=now _index_earliest=1798087200 _index_latest=1798088400 sourcetype="XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+| rex field=_raw "<EventRecordID>(?<pilot_record>[0-9]+)</EventRecordID>"
+| eval pilot_record=tonumber(pilot_record)
+| stats count AS total count(pilot_record) AS parsed dc(pilot_record) AS distinct_ids min(pilot_record) AS first_id max(pilot_record) AS last_id BY host source
+| eval unparsed=total-parsed, duplicates=parsed-distinct_ids, missing_in_range=last_id-first_id+1-distinct_ids

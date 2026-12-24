@@ -1,0 +1,38 @@
+<svg viewBox="0 0 1000 533" width="1000" height="533" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img"><title id="title">Windows offsets against public clocks</title><desc id="desc">Five samples per service per round. The medians remain below zero. Neither reference is the Splunk guest.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#415971"/></marker></defs><g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="533" rx="16" fill="#f3f7fa" stroke="none" stroke-width="1.6"/>
+<text x="38" y="40" fill="#00695e" font-size="16" font-weight="700" text-anchor="start">04   /   TIMING     •     24 DECEMBER 2026</text>
+<text x="38" y="83" fill="#143046" font-size="29" font-weight="700" text-anchor="start">Windows offsets against public clocks</text>
+<circle cx="49" cy="121" r="8" fill="#00695e"/>
+<text x="68" y="128" fill="#00695e" font-size="18" font-weight="700" text-anchor="start">time.windows.com</text>
+<circle cx="369" cy="121" r="8" fill="#285987"/>
+<text x="388" y="128" fill="#285987" font-size="18" font-weight="700" text-anchor="start">ntp.ubuntu.com</text>
+<text x="956" y="128" fill="#415971" font-size="17" font-weight="400" text-anchor="end">Median of five readings, ms</text>
+<line x1="222.0" y1="156" x2="222.0" y2="441" stroke="#d3dfe6" stroke-width="2.5"/>
+<text x="222.0" y="470" fill="#415971" font-size="17" font-weight="400" text-anchor="middle">-780</text>
+<line x1="364.5" y1="156" x2="364.5" y2="441" stroke="#d3dfe6" stroke-width="2.5"/>
+<text x="364.5" y="470" fill="#415971" font-size="17" font-weight="400" text-anchor="middle">-750</text>
+<line x1="507.0" y1="156" x2="507.0" y2="441" stroke="#d3dfe6" stroke-width="2.5"/>
+<text x="507.0" y="470" fill="#415971" font-size="17" font-weight="400" text-anchor="middle">-720</text>
+<line x1="649.5" y1="156" x2="649.5" y2="441" stroke="#d3dfe6" stroke-width="2.5"/>
+<text x="649.5" y="470" fill="#415971" font-size="17" font-weight="400" text-anchor="middle">-690</text>
+<line x1="792.0" y1="156" x2="792.0" y2="441" stroke="#d3dfe6" stroke-width="2.5"/>
+<text x="792.0" y="470" fill="#415971" font-size="17" font-weight="400" text-anchor="middle">-660</text>
+<line x1="934.5" y1="156" x2="934.5" y2="441" stroke="#d3dfe6" stroke-width="2.5"/>
+<text x="934.5" y="470" fill="#415971" font-size="17" font-weight="400" text-anchor="middle">-630</text>
+<text x="40" y="208" fill="#143046" font-size="19" font-weight="700" text-anchor="start">10:56 IST</text>
+<circle cx="459.5" cy="187" r="9" fill="#00695e"/>
+<text x="476.5" y="193" fill="#00695e" font-size="18" font-weight="700" text-anchor="start">-730.0</text>
+<circle cx="334.10000000000014" cy="220" r="9" fill="#285987"/>
+<text x="351.10000000000014" y="226" fill="#285987" font-size="18" font-weight="700" text-anchor="start">-756.4</text>
+<text x="40" y="302" fill="#143046" font-size="19" font-weight="700" text-anchor="start">11:02 IST</text>
+<circle cx="453.7999999999998" cy="281" r="9" fill="#00695e"/>
+<text x="470.7999999999998" y="287" fill="#00695e" font-size="18" font-weight="700" text-anchor="start">-731.2</text>
+<circle cx="461.875" cy="314" r="9" fill="#285987"/>
+<text x="478.875" y="320" fill="#285987" font-size="18" font-weight="700" text-anchor="start">-729.5</text>
+<text x="40" y="396" fill="#143046" font-size="19" font-weight="700" text-anchor="start">11:07 IST</text>
+<circle cx="743.0750000000003" cy="375" r="9" fill="#00695e"/>
+<text x="760.0750000000003" y="381" fill="#00695e" font-size="18" font-weight="700" text-anchor="start">-670.3</text>
+<circle cx="747.3500000000001" cy="408" r="9" fill="#285987"/>
+<text x="764.3500000000001" y="414" fill="#285987" font-size="18" font-weight="700" text-anchor="start">-669.4</text>
+<text x="36" y="509" fill="#415971" font-size="17" font-weight="400" text-anchor="start">Measurements started after the pilot. Neither public reference measures receiver latency.</text>
+</g></svg>

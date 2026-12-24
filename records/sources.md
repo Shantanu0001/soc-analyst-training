@@ -1,0 +1,19 @@
+# Sources and how I used them
+
+[Home](../README.md) · [Publication history](history.md) · [Review method](method.md)
+
+The local reports, original screenshots, configuration excerpts and terminal output establish what I observed. The external references below explain terminology or identify a training exercise. They cannot verify that I ran a command or establish the state of a private machine.
+
+| Question | Reference and use |
+|---|---|
+| What generated the historical dataset? | [Splunk BOTSv3](https://github.com/splunk/botsv3) identifies the exercise material and setup requirements. My own counts are specific to the searches shown. |
+| Which packet exercises were these? | [Brad Duncan, Malware-Traffic-Analysis.net, 31 January](https://www.malware-traffic-analysis.net/2026/01/31/index.html) and [28 February](https://www.malware-traffic-analysis.net/2026/02/28/index.html). I compared filenames, scenario, network context and destination. The January alert was Lumma, the February alert NetSupport. The exact PCAP bytes are unavailable. |
+| Which network evidence should I inspect? | [Zeek log files](https://docs.zeek.org/en/current/reference/zeekscript/log-files.html) and [Wireshark Follow Stream](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html) describe the two views used in chapters 9–10. |
+| What does Windows record? | [Sysmon events](https://learn.microsoft.com/en-us/windows/security/operating-system-security/sysmon/sysmon-events), [4625](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4625), [PowerShell logging](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_logging?view=powershell-5.1) and [process access rights](https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights) distinguish activity, outcomes and permissions. |
+| What identifies a cloud request? | [AWS CloudTrail record contents](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html) explain identity, parameters, request outcome and event identifiers. |
+| Why upgrade? | [Splunk advisory SVD-2026-0603](https://advisory.splunk.com/advisories/SVD-2026-0603) is the historical reason for reviewing 10.2.3. These records do not certify that later installed versions are current. |
+| How should I interpret the pilot? | [Splunk default fields](https://help.splunk.com/en/splunk-enterprise/manage-knowledge-objects/knowledge-management-manual/10.6/fields-and-field-extractions/use-default-fields) describes the difference between event and index times. [Windows Time tools](https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings) describes status and sampling commands. Confirm version-specific settings against the installed specifications. |
+| How do I document an incident? | [NIST SP 800-61 Rev. 3](https://doi.org/10.6028/NIST.SP.800-61r3) and [Google SRE incident guidance](https://sre.google/resources/practices-and-processes/incident-management-guide/) informed the distinction between evidence, decisions and recovery checks. |
+| How is this project organized? | [GitHub's README guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) and [Google technical editing](https://developers.google.com/tech-writing/two/editing) informed the short entry page and separation of chapters from supporting records. |
+
+I used Red Canary's Atomic Red Team material in the original authorized exercises. The technique links describe the intended behaviors. They are not a score for detection coverage. I used the name SwiftOnSecurity from the historical configuration notes. I cannot identify its exact revision.

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1000 526" width="1000" height="526" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img"><title id="title">What came before the flagged traffic?</title><desc id="desc">January login to DNS was about 72 seconds. February account activity occurred before the flagged connection. Each lane has a separate scale.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#415971"/></marker></defs><g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="526" rx="16" fill="#f3f7fa" stroke="none" stroke-width="1.6"/>
+<text x="38" y="40" fill="#00695e" font-size="16" font-weight="700" text-anchor="start">03   /   PACKET TIMELINES     •     UTC</text>
+<text x="38" y="83" fill="#143046" font-size="29" font-weight="700" text-anchor="start">What came before the flagged traffic?</text>
+<rect x="34" y="114" width="930" height="163" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<text x="56" y="146" fill="#00695e" font-size="16" font-weight="700" text-anchor="start">27 JAN 2026</text>
+<text x="56" y="182" fill="#143046" font-size="20" font-weight="700" text-anchor="start">23:04:24</text>
+<text x="56" y="247" fill="#143046" font-size="19" font-weight="400" text-anchor="start">Kerberos</text>
+<text x="930" y="182" fill="#143046" font-size="20" font-weight="700" text-anchor="end">23:05:36</text>
+<text x="930" y="247" fill="#143046" font-size="19" font-weight="400" text-anchor="end">DNS answer lookup</text>
+<line x1="76" y1="207" x2="919" y2="207" stroke="#415971" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="76" cy="207" r="8" fill="#00695e"/>
+<circle cx="893" cy="207" r="8" fill="#285987"/>
+<text x="497" y="191" fill="#415971" font-size="18" font-weight="700" text-anchor="middle">about 72 s</text>
+<rect x="34" y="295" width="930" height="163" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<text x="56" y="327" fill="#00695e" font-size="16" font-weight="700" text-anchor="start">28 FEB 2026</text>
+<text x="56" y="363" fill="#143046" font-size="20" font-weight="700" text-anchor="start">19:55:23.05</text>
+<text x="56" y="428" fill="#143046" font-size="19" font-weight="400" text-anchor="start">Kerberos</text>
+<text x="930" y="363" fill="#143046" font-size="20" font-weight="700" text-anchor="end">19:55:51.37</text>
+<text x="930" y="428" fill="#143046" font-size="19" font-weight="400" text-anchor="end">First flagged flow</text>
+<line x1="76" y1="388" x2="919" y2="388" stroke="#415971" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="76" cy="388" r="8" fill="#00695e"/>
+<circle cx="893" cy="388" r="8" fill="#285987"/>
+<text x="497" y="372" fill="#415971" font-size="18" font-weight="700" text-anchor="middle">about 28 s</text>
+<text x="486" y="428" fill="#893b20" font-size="17" font-weight="700" text-anchor="middle">SAMR began at 19:55:23.23</text>
+<text x="35" y="495" fill="#415971" font-size="18" font-weight="400" text-anchor="start">The two lanes refer to separate captures. Each interval starts with a different login.</text>
+</g></svg>

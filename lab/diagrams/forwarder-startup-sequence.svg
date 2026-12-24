@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="671" viewBox="0 0 1000 671" role="img" aria-labelledby="title desc" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="title">How the marker reached the index</title><desc id="desc">The local probe was refused. The Windows probe succeeded. A failed service start preceded a successful retry.</desc>
+<rect x="1" y="1" width="998" height="669" fill="#f5f8fb" stroke="#c4d3da" stroke-width="1.5" rx="16"/>
+<text x="32" y="39" font-size="16" font-weight="700" fill="#00695f" text-anchor="start">SEQUENCE   /   23–24 DEC 2026   /   UTC</text>
+<text x="32" y="79" font-size="29" font-weight="700" fill="#132d44" text-anchor="start">How the marker reached the index</text>
+<rect x="152" y="106" width="244" height="47" fill="#132d44" stroke="#132d44" stroke-width="1.5" rx="10"/>
+<text x="274" y="137" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Ubuntu probe</text>
+<path d="M274 153 L274 591" stroke="#c4d3da" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="416" y="106" width="244" height="47" fill="#132d44" stroke="#132d44" stroke-width="1.5" rx="10"/>
+<text x="538" y="137" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Windows guest</text>
+<path d="M538 153 L538 591" stroke="#c4d3da" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="721" y="106" width="244" height="47" fill="#132d44" stroke="#132d44" stroke-width="1.5" rx="10"/>
+<text x="843" y="137" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Splunk on Ubuntu</text>
+<path d="M843 153 L843 591" stroke="#c4d3da" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="27" y="207" font-size="16" font-weight="700" fill="#344f65" text-anchor="start">23 DEC</text>
+<text x="27" y="229" font-size="17" font-weight="400" fill="#344f65" text-anchor="start">13:38</text>
+<path d="M274 211 L843 211" stroke="#132d44" stroke-width="3"/>
+<path d="M843 211 l-11 -7 v14 Z" fill="#132d44"/>
+<rect x="475.5" y="180" width="166" height="25" fill="#f5f8fb" stroke="#f5f8fb" stroke-width="1.5" rx="2"/>
+<text x="558.5" y="199" font-size="17" font-weight="700" fill="#132d44" text-anchor="middle">Local TLS probe</text>
+<path d="M843 262 L274 262" stroke="#a13b19" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M274 262 l11 -7 v14 Z" fill="#a13b19"/>
+<rect x="395.5" y="231" width="326" height="25" fill="#f5f8fb" stroke="#f5f8fb" stroke-width="1.5" rx="2"/>
+<text x="558.5" y="250" font-size="17" font-weight="700" fill="#a13b19" text-anchor="middle">Loopback rejected by acceptFrom</text>
+<text x="27" y="315" font-size="16" font-weight="700" fill="#344f65" text-anchor="start">23 DEC</text>
+<text x="27" y="337" font-size="17" font-weight="400" fill="#344f65" text-anchor="start">Preflight</text>
+<path d="M538 319 L843 319" stroke="#2459a1" stroke-width="3"/>
+<path d="M843 319 l-11 -7 v14 Z" fill="#2459a1"/>
+<rect x="617.5" y="288" width="146" height="25" fill="#f5f8fb" stroke="#f5f8fb" stroke-width="1.5" rx="2"/>
+<text x="690.5" y="307" font-size="17" font-weight="700" fill="#2459a1" text-anchor="middle">Windows probe</text>
+<path d="M843 371 L538 371" stroke="#00695f" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M538 371 l11 -7 v14 Z" fill="#00695f"/>
+<rect x="607.5" y="340" width="166" height="25" fill="#f5f8fb" stroke="#f5f8fb" stroke-width="1.5" rx="2"/>
+<text x="690.5" y="359" font-size="17" font-weight="700" fill="#00695f" text-anchor="middle">Server verified</text>
+<text x="27" y="416" font-size="16" font-weight="700" fill="#344f65" text-anchor="start">23 DEC</text>
+<text x="27" y="438" font-size="17" font-weight="400" fill="#344f65" text-anchor="start">14:42</text>
+<rect x="222" y="398" width="633" height="43" fill="#fff2e9" stroke="#d6a281" stroke-width="1.5" rx="7"/>
+<text x="538" y="426" font-size="18" font-weight="700" fill="#a13b19" text-anchor="middle">Forwarder startup failed on Windows. No marker sent.</text>
+<text x="27" y="487" font-size="16" font-weight="700" fill="#344f65" text-anchor="start">REPAIR</text>
+<text x="27" y="509" font-size="17" font-weight="400" fill="#344f65" text-anchor="start">Windows</text>
+<rect x="222" y="465" width="633" height="43" fill="#e7f1fb" stroke="#92b1cb" stroke-width="1.5" rx="7"/>
+<text x="538" y="493" font-size="18" font-weight="700" fill="#132d44" text-anchor="middle">Granted the service read access to its secret file.</text>
+<text x="27" y="559" font-size="16" font-weight="700" fill="#344f65" text-anchor="start">24 DEC</text>
+<text x="27" y="581" font-size="17" font-weight="400" fill="#344f65" text-anchor="start">04:40</text>
+<text x="538" y="597" font-size="18" font-weight="700" fill="#00695f" text-anchor="middle">Record 61238</text>
+<path d="M538 563 L843 563" stroke="#00695f" stroke-width="3"/>
+<path d="M843 563 l-11 -7 v14 Z" fill="#00695f"/>
+<rect x="597.5" y="532" width="186" height="25" fill="#f5f8fb" stroke="#f5f8fb" stroke-width="1.5" rx="2"/>
+<text x="690.5" y="551" font-size="17" font-weight="700" fill="#00695f" text-anchor="middle">Send Sysmon event</text>
+<text x="842" y="597" font-size="18" font-weight="700" fill="#00695f" text-anchor="middle">One match</text>
+<path d="M31 622 L969 622" stroke="#c4d3da" stroke-width="2"/>
+<text x="31" y="652" font-size="17" font-weight="400" fill="#344f65" text-anchor="start">Solid arrows show requests or delivery. Dashed arrows show results. Times are approximate.</text>
+</svg>

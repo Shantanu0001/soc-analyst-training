@@ -1,38 +1,59 @@
-# SOC operations lab
+# Security operations lab
 
-Windows event collection, Splunk investigations and the evidence behind each decision.
+I started with a Windows 10 guest and a question. Could I see an exercise in Splunk and explain what happened to another analyst? My first searches found plenty of matches. One of them labeled the authentication service itself as critical. That mistake shaped the next version of the lab.
 
-**22 December 2026** · Windows 11 Pro · Sysmon 4.91 schema · Splunk Enterprise 10.2.9 · Universal Forwarder 10.2.11
+**[Start at chapter 1](investigations/01-first-windows-lab.md)** · [Original evidence](records/original/README.md) · [Search notebook](records/original/searches/README.md) · [Engineering records](records/README.md)
 
-A search that returned zero events led to two separate checks. Could Splunk still search historical data after a license restriction? Could Windows supply a reliable new stream? The first check recovered **4,962,120 searchable events**. The second surfaced **two driver queue loss reports** during startup. I kept the forwarder stopped while preparing a verified TLS connection.
+The order below follows the original projects, then the dated repairs. The first dated case is from 15 May 2026. January and February are dates on the packet exercises. I have kept the training cases separate from the lab's own incidents. All work here is from a personal training environment.
 
-[Read the December investigation](docs/engineering-checkpoints/2026-12-22/README.md) · [Explore the lab](00-infrastructure/README.md) · [See the evidence](docs/engineering-checkpoints/2026-12-22/evidence/README.md)
+## First Windows lab · May 2026
 
-## What the evidence supports
+| Chapter | Investigation |
+|---|---|
+| [01 · The first Windows lab](investigations/01-first-windows-lab.md) | How did Windows events reach Splunk? |
+| [02 · Password guessing](investigations/02-password-guessing.md) | Did the target actually reject a login? |
+| [03 · Fourteen LSASS matches](investigations/03-lsass-search.md) | How many of the 14 hits were the target itself? |
+| [04 · Encoded PowerShell](investigations/04-encoded-powershell.md) | What did the switch tell me about intent? |
+| [05 · TheHive handover](investigations/05-thehive-handover.md) | What survived in the four case records? |
 
-| Question | Finding | Reproduce or inspect |
-|---|---|---|
-| Did search recover? | Yes. Two historical indexes returned data. Both December warning summaries show zero. | [SPL and time ranges](docs/engineering-checkpoints/2026-12-22/search.md) |
-| Is the endpoint generating events? | Yes. Eleven event IDs across 17,488 retained records. Four error events qualify the result. | [Boot timeline and workload](docs/engineering-checkpoints/2026-12-22/endpoint.md) |
-| Does a remote thread mean compromise? | Two earlier examples traced to scheduled processes. That conclusion applies only to those two. | [Process investigation](docs/field-notes/endpoint-triage.md) |
-| Is Windows data reaching the new index? | Unproven. The dedicated index was empty. The receiver still used plain Splunk TCP. | [Certificate staging](docs/engineering-checkpoints/2026-12-22/forwarding.md) |
+## Historical data · Splunk BOTSv3
 
-## Lab at the checkpoint
+| Chapter | Investigation |
+|---|---|
+| [06 · BOTSv3 inventory](investigations/06-botsv3-inventory.md) | Why were there two different event totals? |
+| [07 · Web, DNS and transfers](investigations/07-web-dns-and-transfers.md) | Which of 447 HTTP failures deserved attention? |
+| [08 · AWS and Windows logons](investigations/08-cloud-and-logons.md) | Can two requests in one second establish persistence? |
 
-![SSH access enabled historical searches. Windows logged locally, with service access, TLS and delivery still pending.](00-infrastructure/diagrams/lab-overview.svg)
+## Packet investigations · Zeek and TShark
 
-Solid lines show paths observed in the lab. Dotted lines mark the proposed pilot. The historical indexes belong to earlier activity.
+| Chapter | Investigation |
+|---|---|
+| [09 · January packet investigation](investigations/09-january-packet-analysis.md) | Which workstation contacted the alert address? |
+| [10 · February packet investigation](investigations/10-february-packet-analysis.md) | What was really on TCP 443? |
 
-## Follow the work
+## Rebuilding the lab · October and November
 
-1. [November baseline](docs/field-notes/platform.md) covers the network repair, backup, upgrade and hardening.
-2. [Telemetry validation](docs/field-notes/endpoint-triage.md) documents benign tests, process correlation and remaining coverage gaps.
-3. [Checkpoint history](docs/engineering-checkpoints/README.md) separates each dated observation from the current state.
-4. [Earlier investigations](case-studies/README.md) revisit three detection exercises, BOTSv3 and two packet analysis cases.
-5. [Next acceptance test](00-infrastructure/runbooks/pilot.md) defines how to prove or reject encrypted delivery of one new event.
+| Chapter | Investigation |
+|---|---|
+| [11 · Preserving the original work](investigations/11-preserving-the-original-work.md) | Why did the public clone miss a whole project? |
+| [12 · Network and Splunk repairs](investigations/12-network-repair-and-splunk-upgrade.md) | Why did every port initially look filtered? |
+| [13 · Remote threads and LSASS](investigations/13-sysmon-process-access.md) | What rights did processes obtain on LSASS? |
 
-## Verify the published evidence
+## Restoring search and proving delivery · December
 
-Run `python tools/verify.py` from the repository root with Python 3.9 or later. The offline check uses only the standard library. It verifies the evidence hashes, arithmetic, reference XML structure and local document links. It makes no lab connections.
+| Chapter | Investigation |
+|---|---|
+| [14 · Search recovery and data loss](investigations/14-splunk-search-recovery.md) | Was the data missing, blocked or outside the time range? |
+| [15 · The failed pilot](investigations/15-forwarder-startup-failure.md) | Why did both a TLS probe and a service start fail? |
+| [16 · The first successful delivery](investigations/16-sysmon-delivery-validation.md) | Could I find the exact Windows event in Splunk? |
+| [17 · Investigating the clocks](investigations/17-clock-investigation.md) | Why did some events appear to arrive early? |
 
-This is a personal training environment. The [evidence guide](docs/standards/README.md) explains how the figures and screenshots were selected. The [roadmap](project-management/ROADMAP.md) distinguishes completed investigations from future work. [Change history](CHANGELOG.md) records the milestones.
+## Where I stopped on 24 December 2026
+
+The replacement Windows 11 guest sent 102 distinct, consecutive Sysmon records to `win_sysmon` during a short test. I matched a known process on both sides. I then stopped the forwarder. I still need to check restart behavior, startup losses and the two clocks.
+
+- [Infrastructure and diagrams](lab/README.md) · [Forwarding runbook](lab/runbooks/sysmon-forwarding.md) · [Reference policy and measurement](lab/validation/README.md)
+- [Corrections to the first reports](records/original/corrections.md) · [History and publication](records/history.md) · [Checks and AI assistance](records/method.md) · [Sources](records/sources.md)
+- [Open AWS case](investigations/next-cloudtrail-identity-review.md) · [Practice plan](practice/README.md) · [Change history](CHANGELOG.md)
+
+You can follow the evidence in a browser without running any commands. Use the records to check the measurements and follow the methods behind each chapter.

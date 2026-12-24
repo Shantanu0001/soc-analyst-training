@@ -1,0 +1,29 @@
+<svg viewBox="0 0 1000 567" width="1000" height="567" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img"><title id="title">The first Windows lab</title><desc id="desc">Three virtual machines. Windows sent logs to Ubuntu. I reviewed the search results and entered cases in TheHive by hand.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#415971"/></marker></defs><g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="567" rx="16" fill="#f3f7fa" stroke="none" stroke-width="1.6"/>
+<text x="38" y="40" fill="#00695e" font-size="16" font-weight="700" text-anchor="start">01   /   DEPLOYMENT     •     MAY 2026</text>
+<text x="38" y="83" fill="#143046" font-size="29" font-weight="700" text-anchor="start">The first Windows lab</text>
+<rect x="35" y="111" width="930" height="389" rx="14" fill="#e4eef4" stroke="#bccee0" stroke-width="1.6"/>
+<text x="60" y="149" fill="#285987" font-size="20" font-weight="700" text-anchor="start">Windows 11 host   /   VMware Workstation</text>
+<rect x="60" y="174" width="333" height="129" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<text x="79" y="208" fill="#143046" font-size="21" font-weight="700" text-anchor="start">Windows 10 guest</text>
+<text x="79" y="239" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Sysmon and Security logs</text>
+<text x="79" y="265" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Universal Forwarder</text>
+<rect x="593" y="174" width="344" height="129" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<text x="612" y="208" fill="#143046" font-size="21" font-weight="700" text-anchor="start">Ubuntu Server 22.04</text>
+<text x="612" y="239" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Splunk Enterprise 10.2.3</text>
+<text x="612" y="265" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Mixed Windows data in main</text>
+<line x1="393" y1="240" x2="592" y2="240" stroke="#415971" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="494" y="225" fill="#00695e" font-size="17" font-weight="700" text-anchor="middle">TCP 9997</text>
+<rect x="60" y="357" width="333" height="116" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<text x="79" y="391" fill="#143046" font-size="21" font-weight="700" text-anchor="start">Kali Linux</text>
+<text x="79" y="422" fill="#415971" font-size="18" font-weight="400" text-anchor="start">TheHive 5 in Docker</text>
+<text x="79" y="448" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Four case records</text>
+<rect x="593" y="357" width="344" height="116" rx="9" fill="white" stroke="#bfced7" stroke-width="1.6"/>
+<text x="612" y="391" fill="#143046" font-size="21" font-weight="700" text-anchor="start">Analyst in a browser</text>
+<text x="612" y="422" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Splunk Web on port 8000</text>
+<text x="612" y="448" fill="#415971" font-size="18" font-weight="400" text-anchor="start">Search and review results</text>
+<line x1="765" y1="303" x2="765" y2="356" stroke="#415971" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="593" y1="418" x2="394" y2="418" stroke="#415971" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="6 6"/>
+<text x="494" y="400" fill="#00695e" font-size="17" font-weight="700" text-anchor="middle">Manual entry</text>
+<text x="36" y="540" fill="#415971" font-size="18" font-weight="400" text-anchor="start">The original notes do not establish transport encryption or an automated case integration.</text>
+</g></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="517" viewBox="0 0 1000 517" role="img" aria-labelledby="title desc" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="title">Two ways into the same Splunk server</title><desc id="desc">Windows sent events to the receiver. A separate SSH tunnel let Kali search the resulting index.</desc>
+<rect x="1" y="1" width="998" height="515" fill="#f5f8fb" stroke="#c4d3da" stroke-width="1.5" rx="16"/>
+<text x="32" y="39" font-size="16" font-weight="700" fill="#00695f" text-anchor="start">DEPLOYMENT   /   24 DEC 2026</text>
+<text x="32" y="79" font-size="29" font-weight="700" fill="#132d44" text-anchor="start">Two ways into the same Splunk server</text>
+<rect x="30" y="108" width="308" height="147" fill="#fff" stroke="#c4d3da" stroke-width="1.5" rx="10"/>
+<rect x="30" y="282" width="308" height="147" fill="#fff" stroke="#c4d3da" stroke-width="1.5" rx="10"/>
+<rect x="649" y="108" width="320" height="321" fill="#fff" stroke="#c4d3da" stroke-width="1.5" rx="10"/>
+<text x="51" y="143" font-size="22" font-weight="700" fill="#132d44" text-anchor="start">Windows 11 guest</text>
+<text x="51" y="177" font-size="19" font-weight="400" fill="#344f65" text-anchor="start">Sysmon Operational</text>
+<text x="51" y="207" font-size="19" font-weight="700" fill="#00695f" text-anchor="start">Universal Forwarder</text>
+<text x="51" y="235" font-size="16" font-weight="400" fill="#344f65" text-anchor="start">Stopped after the test</text>
+<text x="51" y="319" font-size="22" font-weight="700" fill="#132d44" text-anchor="start">Kali Purple guest</text>
+<text x="51" y="354" font-size="19" font-weight="400" fill="#344f65" text-anchor="start">Firefox on the analyst VM</text>
+<text x="51" y="385" font-size="19" font-weight="700" fill="#2459a1" text-anchor="start">Local port 18000</text>
+<text x="51" y="410" font-size="16" font-weight="400" fill="#344f65" text-anchor="start">Loopback only</text>
+<text x="670" y="143" font-size="22" font-weight="700" fill="#132d44" text-anchor="start">Ubuntu Server</text>
+<text x="670" y="190" font-size="19" font-weight="700" fill="#00695f" text-anchor="start">TLS receiver</text>
+<text x="670" y="221" font-size="19" font-weight="400" fill="#344f65" text-anchor="start">Index   /   win_sysmon</text>
+<path d="M670 255 L947 255" stroke="#c4d3da" stroke-width="2"/>
+<text x="670" y="298" font-size="19" font-weight="700" fill="#2459a1" text-anchor="start">SSH service</text>
+<text x="670" y="337" font-size="19" font-weight="400" fill="#344f65" text-anchor="start">Local port 8000</text>
+<text x="670" y="373" font-size="19" font-weight="700" fill="#2459a1" text-anchor="start">Splunk Web</text>
+<text x="670" y="407" font-size="17" font-weight="400" fill="#344f65" text-anchor="start">Search the index</text>
+<path d="M338 185 L648 185" stroke="#00695f" stroke-width="3"/>
+<path d="M648 185 l-11 -7 v14 Z" fill="#00695f"/>
+<text x="493" y="169" font-size="20" font-weight="700" fill="#00695f" text-anchor="middle">Event delivery</text>
+<text x="493" y="217" font-size="18" font-weight="400" fill="#00695f" text-anchor="middle">TLS 1.2  /  TCP 9997</text>
+<path d="M338 344 L648 344" stroke="#2459a1" stroke-width="3"/>
+<path d="M648 344 l-11 -7 v14 Z" fill="#2459a1"/>
+<text x="493" y="328" font-size="20" font-weight="700" fill="#2459a1" text-anchor="middle">Browser access</text>
+<text x="493" y="376" font-size="18" font-weight="400" fill="#2459a1" text-anchor="middle">SSH tunnel  /  TCP 22</text>
+<text x="31" y="469" font-size="18" font-weight="400" fill="#132d44" text-anchor="start">Arrows show which guest opened the connection. All three guests ran in VMware.</text>
+<text x="31" y="495" font-size="18" font-weight="400" fill="#132d44" text-anchor="start">The browser tunnel could drop without interrupting event delivery.</text>
+</svg>

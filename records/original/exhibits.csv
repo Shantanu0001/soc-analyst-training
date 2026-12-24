@@ -1,0 +1,48 @@
+exhibit,chapter,view,reading,excerpt
+E01,1,Windows log inventory,"Five source types total 11,994. This view shows where the data arrived.",1-sources.png
+E02,1,Sysmon event mix,"8,558 events grouped into twelve kinds. ID 10 is absent from this sample.",2-event-mix.png
+E03,2,Shell activity,Three hits. Two share a timestamp. The original filter includes the exercise runner.,3-original-filter.png
+E04,3,"LSASS search, first view",The search sets severity. It matches two text fragments.,4-broad-search.png
+E05,3,"LSASS search, continuation",Additional rows of the same result. Applications mentioned in a command may never have completed.,
+E06,3,"LSASS search, final view",Check the rows where LSASS itself starts before counting suspicious actions.,
+E07,4,PowerShell matches,Four rows. Compare the shorter flags with the later manual example.,7-encoding.png
+E08,3,Raw Sysmon record,The record reports a process start. The parent field is the clue to investigate.,
+E09,2,Password exercise definition,The console describes a test. This screen does not report an authentication result.,
+E10,3,LSASS exercise definition,The console displays details for one test. Execution status remains separate.,
+E11,4,PowerShell console,The manual demonstration provides context for the message in the search.,
+E12,5,TheHive queue,Test case 1 and exercises 2–4. All four show New.,12-case-queue.png
+E13,5,Case 3 detail,"General tab, severity and description. No completed task view.",
+E14,6,Host ranking,"Top 20 hosts. The job reports 2,083,056 events.",
+E15,6,Sourcetype ranking,"107 groups from 1,944,092 events. Different job and earlier boundary.",15-inventory.png
+E16,7,HTTP clients,"Top requester has 2,207 entries. Direction depends on which side of the request is local.",
+E17,7,HTTP misses,447 records grouped into 114 destination and path rows.,17-misses.png
+E18,7,DNS activity,"Internal services, cloud services and mail names lead the query ranking.",
+E19,7,Long names,The top results include 72-character reverse DNS names.,
+E20,7,TCP volume,The first pair exceeds 108 MiB. Direction needs checking.,
+E21,7,HTTP volume,The same pair appears in the HTTP results. Check for overlapping measurements.,
+E22,8,AWS request types,"6,571 API records. Counts alone cannot establish the outcome.",22-api-counts.png
+E23,8,Identity changes,Two API calls in a single displayed second. The target identity is absent from this table.,23-calls.png
+E24,8,Windows failures,"Three source events, four account groups and six grouped memberships.",
+E25,7,"Path table, continuation",Additional PHP names from the missing-path search in E17.,
+E26,8,"API list, continuation",CloudTrail operation counts from the other end of the table.,
+E27,8,Windows successes,"427 events, limited to ten groups for display. Services dominate.",
+E28,6,VPC flow fields,"97,448 records and 11 fields in a summary. Traffic fields were missing from the view.",
+E29,8,Category totals,878 events in four returned categories. No unified attack sequence.,29-groups.png
+E30,9,January exercise inventory,"The extracted Zeek logs include DHCP, HTTP, LDAP and TLS sources for further review.",30-jan-logs.png
+E31,9,January connections,A single internal originator appears against the supplied responder. Sort by timestamp.,
+E32,9,January DNS,The answer connects the exercise name to the supplied address in that interval.,
+E33,9,January Kerberos,The displayed requests supply a principal and host-related service names.,
+E34,9,January Ethernet sources,Nine consistent addresses. One row shows a gateway and two IP headers.,
+E35,9,SAMR field catalogue,The parser exposes multiple possible full-name fields.,
+E36,9,January directory response,A name appears five times. Match the request before attributing it.,
+E37,10,February exercise inventory,Check that both HTTP and TLS logs exist before using absence as evidence.,37-feb-logs.png
+E38,10,Port and service,The selected connection shows HTTP on TCP 443.,
+E39,10,TLS search,The destination search prints no matching lines.,
+E40,10,TLS positive control,The same client has TLS entries for other destinations.,
+E41,10,February DNS,An answer links the selected name and responder.,
+E42,10,February Kerberos,A user and workstation appear before the connection. Missing fields require context.,
+E43,10,February Ethernet sources,Ten displayed packets agree. The rest have not been counted here.,
+E44,10,Account operations,The visible sequence includes a domain listing and a user query during logon.,
+E45,10,February directory response,Frame 339 yields a full-name field. Request binding still needs review.,
+E46,10,Reassembled stream,Request and reply framing supports readable HTTP on the selected connection.,46-response.png
+E47,10,Stream continuation,More messages from the same conversation. Opaque content remains.,

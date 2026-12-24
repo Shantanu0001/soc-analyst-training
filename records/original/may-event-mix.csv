@@ -1,0 +1,13 @@
+event_id,event_name,count
+1,Process creation,6627
+13,Registry value set,1264
+22,DNS query,292
+11,File creation,144
+5,Process termination,83
+12,Registry object creation or deletion,66
+3,Network connection,48
+8,Remote thread,14
+6,Driver loaded,8
+4,Sysmon service state,6
+255,Error,4
+16,Configuration change,2
